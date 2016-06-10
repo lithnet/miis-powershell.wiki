@@ -36,6 +36,7 @@ Start-ManagementAgent ACMA FI
 | Cmdlet | Description |
 | --------- | ----------- |
 | [[Clear-RunHistory]] | Clears the run history from the synchronization service |
+| [[Clear-FullSyncWarning]] | Clears the 'full sync required' warning message |
 | [[Disconnect-CSObject]] | Disconnects a connector space object from the metaverse |
 | [[Export-MetaverseConfiguration]] | Exports the metaverse configuration to a file | 
 | [[Export-ManagementAgent]] | Exports a management agent to a file | 
