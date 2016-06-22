@@ -1,4 +1,4 @@
-![](https://github.com/lithnet/acma/wiki/images/logo-ex-small.png)
+![](https://github.com/lithnet/miis-powershell/wiki/images/logo-ex-small.png)
 # FIM/MIM Synchronization Service PowerShell Module
 
 The Lithnet FIM/MIM Synchronization Service PowerShell Module provides tools that allow interactions with the FIM/MIM Synchronization engine that goes beyond what is exposed via the supported WMI provider.
