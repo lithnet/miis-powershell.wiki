@@ -2,18 +2,31 @@
 ## Synopsis
 Clears the 'full sync required' warning message from a management agent
 ## Syntax
-    Clear-FullSyncWarning [-MA] <Object> [<CommonParameters>]
+    Clear-FullSyncWarning [-MAName] <String> [<CommonParameters>]
+    Clear-FullSyncWarning [-MA] <ManagementAgent> [<CommonParameters>]
+    Clear-FullSyncWarning [<CommonParameters>]
 
 ## Description
 The [[Clear-FullSyncWarning]] cmdlet stops any run in progress on the specified management agent
 
 ## Parameters
-#### -MA \<string>
-The name of the management agent to stop
+#### -MAName \<string>
+The name of the management agent to clear the full sync warning from
 
 | | |
 | --- | --- |
-| Required? | true |
+| Required? | false |
+| Position? | 1 |
+| Default value |
+| Accept pipeline input? | false |
+| Accept wildcard characters? | false |
+
+#### -MA \<ManagementAgent>
+The management agent to clear the full sync warning from
+
+| | |
+| --- | --- |
+| Required? | false |
 | Position? | 1 |
 | Default value |
 | Accept pipeline input? | false |
@@ -26,5 +39,11 @@ OutBuffer, PipelineVariable, and OutVariable. For more information, see
 [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## Examples
-### Clears the full sync warning for a management agent
-    PS C:\> Clear-FullSyncWarning ADMA
+### Clears the full sync warning for a management agent using its name
+    PS C:\> Clear-FullSyncWarning -MAName ADMA
+
+### Clears the full sync warning for a management agent using the pipeline
+    PS C:\> Get-ManagementAgent ADMA | Clear-FullSyncWarning 
+
+### Clears the full sync warning for all management agents
+    PS C:\> Clear-FullSyncWarning 
