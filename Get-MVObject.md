@@ -2,6 +2,8 @@
 ## Synopsis
 Gets one or more objects from the metaverse
 ## Syntax
+    Get-MVObject [-ObjectType] <String> [<CommonParameters>]
+
     Get-MVObject [-ObjectType] <String> [-Attribute] <String> [-Value] <Object> [<CommonParameters>]
 
     Get-MVObject [-ID] <Guid> [<CommonParameters>]
@@ -95,6 +97,10 @@ ObjectClasses      : {placeholder}
 DN                 : ea2a2a25-ad02-e611-8020-005056b50bb9
 DNAttributes       : {}
 ID                 : ea2a2a25-ad02-e611-8020-005056b50bb9
+```
+### Get metaverse objects of type 'user'
+```
+PS C:\> Get-MVObject -ObjectClass user 
 ```
 ### Get metaverse objects matching a specific account name
 The following example searches the metaverse for an object of type 'user' with an accountName of 'jsmith'
