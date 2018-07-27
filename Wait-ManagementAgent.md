@@ -6,7 +6,7 @@ Waits for a management agent run to complete
     Wait-ManagementAgent [-MA] <Object> [<CommonParameters>]
 
 ## Description
-The [[Wait-Management]] agent cmdlet displays progress of the current run, and exits once the run has finished. If no run is in progress on the specified MA, then the cmdlet returns immediately
+The [[Wait-ManagementAgent]] cmdlet displays progress of the current run, and exits once the run has finished. If no run is in progress on the specified MA, then the cmdlet returns immediately
 
 ## Parameters
 #### -MA \<string>
